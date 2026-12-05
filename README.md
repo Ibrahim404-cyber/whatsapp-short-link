@@ -9,7 +9,7 @@
 </p>
 
 ---
-## https://ibrahim404-cyber.github.io/What-sapp-short-link/
+## https://ibrahim404-cyber.github.io/whatsapp-short-link/
 
 ## ✨ Features
 
